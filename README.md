@@ -1,5 +1,5 @@
 # Early Disease Prediction Using Machine Learning on Health Data
-HCLTech Career Shaper Programme - Project 9 (AIML)
+
 
 **Disclaimer:** educational project; NOT for clinical diagnosis without medical supervision.
 
