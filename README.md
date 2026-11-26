@@ -1,5 +1,6 @@
 # Early Disease Prediction Using Machine Learning on Health Data
 
+**Live App:** https://early-disease-prediction-dzdaepmvfn3erz6mxuordr.streamlit.app/
 
 **Disclaimer:** educational project; NOT for clinical diagnosis without medical supervision.
 
