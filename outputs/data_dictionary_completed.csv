@@ -1,0 +1,9 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,description
+patient_id,string (ID),P0001,P0002,P0003,No,Anonymised unique patient identifier (P0001-P5000). Contains no personal information; not used as a model feature.
+age,integer,30,67,73,No,Patient age in years (valid range 18-100; dataset covers 25-80). Risk of most chronic diseases rises with age.
+bmi,float,20.7,27.7,18.7,No,"Body Mass Index in kg/m2 (valid 12-60). Values >=30 indicate obesity, a risk factor for diabetes and hypertension."
+blood_pressure,integer,136,128,106,No,Systolic blood pressure in mmHg (valid 60-220). Values >=140 suggest hypertension.
+glucose,integer,156,87,131,No,Blood glucose level in mg/dL (valid 40-400). Fasting values >=126 mg/dL are consistent with diabetes.
+cholesterol,integer,191,158,273,No,Total serum cholesterol in mg/dL (valid 80-500). Values >=240 are classed as high; linked to heart disease.
+smoking,integer (binary 0/1),1,0,0,No,"Smoking status, binary: 1 = current smoker, 0 = non-smoker. Risk factor for heart disease."
+label,"integer (binary 0/1, target)",1,1,0,No,"Target variable, binary: 1 = disease present / high risk (diabetes, heart disease or hypertension), 0 = no disease."

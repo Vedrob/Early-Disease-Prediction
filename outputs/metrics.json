@@ -1,0 +1,55 @@
+{
+  "n_rows": 5000,
+  "n_cols": 8,
+  "anomaly_rows_flagged": 135,
+  "implausible_by_column": {
+    "age": 0,
+    "bmi": 34,
+    "blood_pressure": 34,
+    "glucose": 34,
+    "cholesterol": 33
+  },
+  "best_model": "XGBoost",
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.713,
+      "precision": 0.7259100642398287,
+      "recall": 0.6807228915662651,
+      "f1": 0.7025906735751295,
+      "roc_auc": 0.7992167874685996,
+      "cv_auc_mean": 0.7760998182793056,
+      "cv_auc_std": 0.010674287718405413
+    },
+    "Random Forest": {
+      "accuracy": 0.714,
+      "precision": 0.712,
+      "recall": 0.714859437751004,
+      "f1": 0.7134268537074149,
+      "roc_auc": 0.8029488471815549,
+      "cv_auc_mean": 0.7843437155248065,
+      "cv_auc_std": 0.0140251400500076
+    },
+    "XGBoost": {
+      "accuracy": 0.723,
+      "precision": 0.7232323232323232,
+      "recall": 0.7188755020080321,
+      "f1": 0.7210473313192346,
+      "roc_auc": 0.8097689563033008,
+      "cv_auc_mean": 0.7862399892361887,
+      "cv_auc_std": 0.012243112345942707
+    }
+  },
+  "shap_mean_abs": {
+    "age": 0.6079999804496765,
+    "glucose": 0.46399998664855957,
+    "blood_pressure": 0.3149999976158142,
+    "bmi": 0.24199999868869781,
+    "cholesterol": 0.21299999952316284,
+    "smoking": 0.18299999833106995
+  },
+  "auc_on_original_500": 0.5526796334455781,
+  "class_balance": {
+    "0": 0.502,
+    "1": 0.498
+  }
+}
